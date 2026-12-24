@@ -1,0 +1,20 @@
+# Fiwo
+
+> Fiwo is a constructed language, built so that every sentence can be read in only one way. It was made by Joshua Leon Arkema Barends for people first, and for AI too. This site has the guidebook, the dictionary and everything an AI needs to read and write Fiwo. All of it is CC BY 4.0. Language data of 24 December 2026.
+
+An older language with the same name used different words and rules. Use only what is on this site now. Where the rule book says "Fiwo 2.0", it means the Fiwo on this site.
+
+## Start here
+
+- [Fiwo in one page](https://fiwo-web.com/ai/fiwo-start.md): enough for simple sentences (6 KB)
+- [Rule book](https://fiwo-web.com/ai/fiwo-rule-book.md): every rule and every word, and how to answer in Fiwo (123 KB). Read this before you translate
+- [Parser](https://fiwo-web.com/ai/fiwo-parser.zip): a Python program without dependencies that says whether a Fiwo sentence is right (103 KB)
+
+## Pages for people
+
+- [Guidebook](https://fiwo-web.com/learn/guidebook/): 72 short chapters with exercises
+- [Reader](https://fiwo-web.com/learn/reader/): stories in Fiwo with English, line by line
+- [Dictionary](https://fiwo-web.com/dictionary/): 2,222 words, each with its own page
+- [Translator](https://fiwo-web.com/translator/): English to Fiwo and Fiwo to English by rules, and checks a Fiwo sentence word by word (needs JavaScript)
+- [Why Fiwo](https://fiwo-web.com/why/): why it exists and how it was tested. So far only with AI readers, not yet with people
+- [Licence](https://fiwo-web.com/licence/): anyone may use the language freely. Copying or building on this material, also for money, needs credit with a link to the licence, and a note of any changes
