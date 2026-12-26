@@ -1,0 +1,275 @@
+# Fiwo dictionary, part 5 of 8: "low" to "performer"
+
+Every word with its definition, in order of the English. Fiwo is a constructed language by Joshua Leon Arkema Barends. CC BY 4.0. Language data of 26 December 2026. All files: https://fiwo-web.com/llms.txt. This file is complete when its last line is END OF FILE.
+
+- **low** = *nil* (modifier, Qualities): Close to the ground, not tall: a low wall, a low table. Opposite: *yal*.
+- **to lower** = *franil* (verb, from fra + nil): To bring something to a lower place or level: lower a flag, a price, your voice. Opposite: *frayal*.
+- **luck** = *kesmas* (noun, Things & ideas): Good or bad things that happen to you, not because of what you did.
+- **lucky** = *mokesmas* (modifier, from mo + kesmas): Having good luck, bringing it, or happening by it: a lucky person, a lucky number, a lucky escape.
+- **machine** = *glataf* (noun, Things & ideas): A thing with parts that work together to do a job, using power.
+- **made of iron** = *mokluha* (modifier, from mo + kluha): Made of iron, or like iron: an iron gate.
+- **made of plastic** = *modasrik* (modifier, from mo + dasrik): Made of plastic, or like plastic: a plastic bag.
+- **made of silver** = *mokilba* (modifier, from mo + kilba): Made of silver, or like silver in colour: a silver ring, silvery hair.
+- **main** = *rais* (modifier, Other): The most important or the biggest of its kind: the main road, the main reason.
+- **make** = *san* (verb, Handling & doing): To bring something into being: make, create. Making in factories is *sas*.
+- **make a hole** = *setoqge* (verb, from se + toqge): To make a hole in something.
+- **make a mistake** = *segalte* (verb, from se + galte): To do or say something wrong without meaning to.
+- **make a profit** = *sekrumaf* (verb, from se + krumaf): To earn more than it cost.
+- **to make a sound** = *sedranil* (verb, from se + dranil): To make a sound or a noise: the bell sounds, the engine sounds loud. How something appears to be is *paler*.
+- **make an effort** = *forkar* (verb, Handling & doing): To put a lot of energy into doing something. Try (*fawal*) only says that you attempt it.
+- **make cry** = *fraproyan* (verb, from fra + proyan): To make someone cry.
+- **make curious** = *frayurxak* (verb, from fra + yurxak): To make someone want to know more: the title made me curious.
+- **make disappear** = *fraplisal* (verb, from fra + plisal): To make someone or something disappear: make a mistake disappear, a card.
+- **make famous** = *framalhir* (verb, from fra + malhir): To make someone or something famous.
+- **make feel** = *frafil* (verb, from fra + fil): To give someone a certain feeling: the song makes me feel young.
+- **make fit** = *frahusil* (verb, from fra + husil): To change something so that it suits a person, a use or a time.
+- **make forget** = *frabolnas* (verb, from fra + bolnas): To make someone forget something: the music made me forget the pain.
+- **make happy** = *frahuxe* (verb, from fra + huxe): To make someone happy. Opposite: *framanxen*.
+- **make hungry** = *frahaqkef* (verb, from fra + haqkef): To make someone hungry: the smell of bread makes me hungry.
+- **make jealous** = *frahagur* (verb, from fra + hagur): To make someone jealous.
+- **make laugh** = *fraxunsan* (verb, from fra + xunsan): To make someone laugh.
+- **make music** = *sedaqgis* (verb, from se + daqgis): To make music, with the voice or an instrument.
+- **make nervous** = *frayabran* (verb, from fra + yabran): To make someone nervous.
+- **make peace** = *sedibis* (verb, from se + dibis): To end a war or a quarrel.
+- **make proud** = *franorgus* (verb, from fra + norgus): To make someone proud: you made us proud.
+- **make real** = *fraren* (verb, from fra + ren): To make something real that was only an idea or a wish: make a dream come true.
+- **make rise** = *frafirtas* (verb, from fra + firtas): To make something go up by itself: rain made the river rise. Lifting it to a higher place yourself is *frayal*.
+- **make run** = *fraxiran* (verb, from fra + xiran): To make a person or an animal run: run a horse.
+- **make safe, secure** = *fralegur* (verb, from fra + legur): To make a place, a thing or a person safe: make a road safe, secure a house for the night. Keeping danger away from them is *bucan*.
+- **make stay, keep back** = *frabraxan* (verb, from fra + braxan): To make someone or something stay where it is: the storm kept us at home.
+- **make suffer, torture** = *frabufris* (verb, from fra + bufris): To make someone suffer.
+- **make sure, assure** = *fralutak* (verb, from fra + lutak): To take away someone's doubt about something: she assured me that it was safe.
+- **make the same** = *framaf* (verb, from fra + maf): To make two or more things the same: make the sides the same length.
+- **make think** = *frapes* (verb, from fra + pes): To make someone think about something: her question made me think.
+- **make use, let use** = *frasal* (verb, from fra + sal): To make or let someone use something: the teacher made us use pens.
+- **make waves** = *seklehar* (verb, from se + klehar): To move up and down like the sea.
+- **maker** = *tasan* (noun, from ta + san): Someone who makes something: a maker of shoes, of toys, of films. Someone who makes houses is a builder: *tabanan*.
+- **male, masculine** = *mokrak* (modifier, from mo + krak): Of men, or male, or like a man: a male singer, a male dog, a masculine voice. Opposite: *mowor*.
+- **man** = *krak* (noun, People & family): An adult male human. Opposite: *wor*.
+- **manage** = *sanhal* (verb, Other): To be in charge of a business, a team or a piece of work and keep it going. To go first and guide people is *blider*.
+- **management** = *dusanhal* (noun, from du + sanhal): Being in charge of a business, a team or a piece of work and keeping it going. Going first and guiding people is leadership: *dublider*.
+- **manual, by hand** = *mogran* (modifier, from mo + gran): Of the hand or like a hand, or done by hand and not by a machine: a hand signal, manual work.
+- **many** = *lus* (modifier, Qualities): A large number or amount of: *kouk lus* = many dogs; *kwa lus* = much water. Opposite: *nal*.
+- **map** = *dishuf* (noun, Things & ideas): A drawing of a place that shows where things are. Includes maps on a phone.
+- **market** = *gusbuk* (noun, Society): A place where people meet to buy and sell, or the trade in a product in general.
+- **marriage, wedding** = *duxatis* (noun, from du + xatis): Becoming husband and wife, the day it is celebrated, or the life together that follows.
+- **married** = *rixatis* (modifier, from ri + xatis): Having a husband or a wife.
+- **marry** = *xatis* (verb, Life, events & change): To become someone's husband or wife.
+- **marry (two people)** = *fraxatis* (verb, from fra + xatis): To make two people husband and wife, as a priest or an official does.
+- **material** = *derya* (noun, Things & ideas): What something is made of, or what you need to make it: wood, stone, cloth. Not information.
+- **matter** = *was* (noun, Things & ideas): Something that people talk about or deal with: a matter of money, a family matter. If it causes trouble, it is *wan*.
+- **may (after the verb)** = *sos* (grammar, Mood): May / is allowed to: permission. Right after the verb: *bel panu sos* = you may go; *bel panu yo-sos* = you may not go (not allowed). Being able is *bok*.
+- **maybe (sentence start)** = *ras* (grammar, Mood): Maybe / perhaps: the speaker thinks it possible but isn't sure. At the start of the sentence: *ras pra sunu diru* = maybe he'll come tomorrow. Weaker than *gik*.
+- **meal** = *wamil* (noun, Life, events & change): The food eaten at one time, such as breakfast or supper.
+- **mean** = *patal* (verb, Speaking & thinking): To have as meaning: what a word or sign stands for.
+- **meaning** = *dupatal* (noun, from du + patal): What a word, a sign or an act says or stands for: the meaning of a dream.
+- **means of payment** = *glufuhan* (noun, from glu + fuhan): What you pay with: cash, a card, a phone.
+- **measure** = *xexan* (verb, Handling & doing): To find out how big, long, heavy or hot something is, using numbers.
+- **measurement** = *kloxexan* (noun, from klo + xexan): The number you get when you measure something: the measurements of a room.
+- **measuring tool** = *gluxexan* (noun, from glu + xexan): A tool that shows how long, hot or large something is.
+- **meat** = *karle* (noun, Things & ideas): The soft parts of an animal's body, eaten as food. Includes chicken and fish.
+- **mechanical** = *moglataf* (modifier, from mo + glataf): Of a machine, or done by one.
+- **media** = *krilan* (noun, Society): All the ways news and information reach many people at once: websites, social media, television, radio, newspapers. The news itself is *wambar*.
+- **medical** = *modiwa* (modifier, from mo + diwa): To do with medicine and treating people, or used as a medicine: medical help, a medicinal plant.
+- **medicine** = *diwa* (noun, Things & ideas): Something you take or put on to treat or prevent an illness. Not the study of medicine, and not illegal drugs.
+- **meet** = *prabal* (verb, Life, events & change): To come together with someone.
+- **meeting** = *duprabal* (noun, from du + prabal): Coming together with someone, by plan or by chance: a meeting at work, a first meeting.
+- **meeting place** = *kwiprabal* (noun, from kwi + prabal): A place where people meet.
+- **melt** = *piwal* (verb, Life, events & change): To turn from solid to liquid because it gets warm, like ice.
+- **melt (something)** = *frapiwal* (verb, from fra + piwal): To make something melt: melt butter, melt ice.
+- **melted** = *ripiwal* (modifier, from ri + piwal): Turned from solid to liquid by getting warm: melted ice, melted chocolate.
+- **member** = *wemba* (noun, Other): One of the people who belong to a group, a club, a team or a family.
+- **memory** = *ducedas* (noun, from du + cedas): Keeping things in your mind and finding them again, or one thing you remember: a good memory, a memory of my school days.
+- **a memory** = *klocedas* (noun, from klo + cedas): Something you remember from the past.
+- **mental** = *motenme* (modifier, from mo + tenme): To do with the mind, not the body: mental health, mental work. Opposite: physical, *mogle*.
+- **mention** = *sipral* (verb, Speaking & thinking): To say something about a person or thing in a few words, without going into it.
+- **message** = *grixal* (noun, Things & ideas): A short piece of information sent to someone, written or spoken. Includes texts and voice notes.
+- **to message, send a text** = *segrixal* (verb, from se + grixal): To send someone a short piece of information, mostly by phone or computer. For a thing that you send, use *frapan*.
+- **metal** = *dituf* (noun, Nature & world): A hard, mostly shiny material such as iron, gold or copper.
+- **metal, made of metal** = *modituf* (modifier, from mo + dituf): Made of metal, or like metal: a metal box, a metallic sound.
+- **metalworker** = *tadituf* (noun, from ta + dituf): Someone who makes things from metal.
+- **metre** = *gimeta* (noun, Measuring): A unit of length, m: *garpul seyal gimeta her* = the tree is 5 m tall. A thousand of them is *kilmak*.
+- **middle** = *dedal* (noun, Things & ideas): The part that is equally far from the ends or sides, as a relation noun: *kron dedal xon glir* = in the middle of the city. Opposite: *dordes*.
+- **military** = *mokarpin* (modifier, from mo + karpin): To do with soldiers, the army or war: a military plane, a military leader.
+- **milk** = *decer* (noun, Things & ideas): The white liquid that mothers make to feed their babies, or that we drink from cows. Includes plant milk.
+- **mind** = *tenme* (noun, Things & ideas): The part of a person that thinks, feels and remembers. Not the brain as an organ.
+- **minus / negative (maths)** = *cef* (grammar, Numbers): Minus, between two numbers: *her cef fles* = 5 − 3. Before a lone number: negative (*cef her* = −5).
+- **minute** = *drimin* (noun, Time): A length of time: 60 seconds. *mik soli drimin her* = I walked for 5 minutes. Clock times use bare numbers.
+- **mirror** = *despek* (noun, Things & ideas): A piece of glass in which you can see yourself.
+- **miss** = *sotran* (verb, Speaking & thinking): To feel sad because someone or something isn't with you. Not missing a bus or a target.
+- **mistake** = *galte* (noun, Things & ideas): Something done or thought wrongly, without wanting to.
+- **mix** = *binlan* (verb, Handling & doing): To put different things together so that they become one and are hard to separate.
+- **mixture** = *klobinlan* (noun, from klo + binlan): What you get when things are put together until they are hard to separate: a mixture of milk and egg, of feelings.
+- **modern** = *naduk* (modifier, Qualities): Belonging to the present time, or using the newest ideas and methods.
+- **to modernise** = *franaduk* (verb, from fra + naduk): To change something so that it fits the present time: modernise a kitchen, a law.
+- **moment** = *tobal* (noun, Time): A very short time, or one point in time: in that moment. Time in general is *wak*.
+- **momentary** = *motobal* (modifier, from mo + tobal): Lasting only a moment.
+- **money** = *trin* (noun, Society): Coins, notes or numbers in an account, used to buy and sell.
+- **month** = *dan* (noun, Time): One of the twelve parts of a year, about 30 days. Named months are *dano* + a number: *danoflon* = January.
+- **monthly** = *modan* (modifier, from mo + dan): Happening every month, or counted over one month: a monthly visit, the monthly rent.
+- **moon** = *kemun* (noun, Nature & world): The large round body that circles the Earth and shines at night.
+- **more** = *nas* (modifier, Qualities): More: a greater degree or amount. After a quality verb: *kasda seyar nas hena garpul* = the house is bigger than the tree; in a compound: *kasda yar-o-nas* = a bigger house; after a noun: *kouk nas* = more dogs. Opposite: *yagal* (less).
+- **morning** = *kubas* (noun, Time): The early part of the day, from sunrise to about midday. *kubas yas* = good morning.
+- **most** = *nak* (modifier, Qualities): Most: the greatest degree of all. *garpul seyar nak* = the tree is the biggest; *garpul yar-o-nak* = the biggest tree.
+- **mother** = *gen* (noun, People & family): A female parent. Opposite: *dak*.
+- **motherly** = *mogen* (modifier, from mo + gen): Of a mother, or like one: motherly love.
+- **mountain** = *tunmin* (noun, Nature & world): A very high hill of rock and earth.
+- **mountain dweller, mountaineer** = *tatunmin* (noun, from ta + tunmin): Someone who lives in the mountains or climbs them.
+- **mountain range** = *gretunmin* (noun, from gre + tunmin): Mountains that stand together in a long line.
+- **mountainous** = *motunmin* (modifier, from mo + tunmin): Full of mountains, or like a mountain.
+- **mouth** = *gunha* (noun, Body): The opening in the face for eating, drinking and speaking.
+- **move** = *bomer* (verb, Moving & position): To change position or place. The general word for any movement; going away is *pan*, coming is *sun*.
+- **move (something)** = *frabomer* (verb, from fra + bomer): To make something change its place or position: move a chair, move your arm.
+- **move further away** = *frayul* (verb, from fra + yul): To make something further away, or put more space between things.
+- **movement** = *dubomer* (noun, from du + bomer): Changing place or position, of a body or a thing: the movement of a hand, of the sea.
+- **movie** = *gisdes* (noun, Other): A story told in moving pictures, shown in a cinema or on a screen. Any recording of moving pictures is *kinhin*.
+- **mud** = *kicer* (noun, Nature & world): Soft, wet earth.
+- **muddy** = *mokicer* (modifier, from mo + kicer): Covered with mud, full of it, or like mud: muddy shoes, a muddy road.
+- **muscle** = *gusgur* (noun, Body): The parts inside the body that pull on the bones to make you move.
+- **muscular** = *mogusgur* (modifier, from mo + gusgur): With strong muscles, or to do with muscles: a muscular man, muscular pain.
+- **museum** = *wanhaf* (noun, Places & buildings): A building where old, beautiful or interesting things are kept for people to look at.
+- **music** = *daqgis* (noun, Other): Sounds put together with the voice or with instruments so that people like to hear them. One piece with words is a song: *klocashan*.
+- **musical** = *modaqgis* (modifier, from mo + daqgis): To do with music, or good at it: a musical family, a musical evening.
+- **musical instrument** = *gludaqgis* (noun, from glu + daqgis): Something you make music with: a guitar, a drum.
+- **musician** = *tadaqgis* (noun, from ta + daqgis): Someone who plays or makes music, as a job or not. Someone who sings is also called a singer: *tacashan*.
+- **must (after the verb)** = *ges* (grammar, Mood): Must / has to: it is required. Right after the verb, by Look Left: *pra sunu ges* = he must come. *pra nor sunu ges* = he must not come (the verb is negated); *pra sunu yo-ges* = he doesn't have to come (the duty is negated).
+- **mysterious** = *moglous* (modifier, from mo + glous): Hard to explain or understand, so that you wonder about it: a mysterious light, a mysterious man.
+- **mystery** = *glous* (noun, Things & ideas): Something that nobody can explain or understand yet.
+- **name** = *kunan* (noun, People & family): The word or words a person, animal, place or thing is called by. Names follow *den* when needed.
+- **to name** = *sekunan* (verb, from se + kunan): To give someone or something a name, or to say its name: name a ship, name three rivers.
+- **name marker before a name** = *den* (grammar, Nouns): Name marker before a name. Optional; use it for clarity, in AI and computer use, and when a name sounds like an ordinary word.
+- **named** = *risekunan* (modifier, from ri + se + kunan): Having a certain name, or having been given one: a boy named Josh.
+- **narrow** = *marbuk* (modifier, Qualities): Only a short way from one side to the other: a road, a door, a bed. Opposite: wide (*hikwan*).
+- **nation** = *kruf* (noun, Places & buildings): A large group of people who share a history, language or culture, with or without a state. The state is *dek*.
+- **national** = *mokruf* (modifier, from mo + kruf): Belonging to a whole nation, or shared by all of it: a national team, a national holiday. For the whole world, use global: *mokal*.
+- **near** = *micin* (modifier, Qualities): At a short distance from here or from a given place, or not far off in time. Opposite: *yul*.
+- **nearness, closeness** = *dumicin* (noun, from du + micin): Being at a short distance, in place or in time: the nearness of the sea, of the holidays. Opposite: *duyul*.
+- **neck** = *kwelef* (noun, Body): The part of the body between the head and the shoulders.
+- **need** = *cemes* (verb, Speaking & thinking): To require something: you can't do without it. Wanting is *sar*.
+- **need (noun)** = *ducemes* (noun, from du + cemes): Something you must have to live or to do something: a need for sleep. Something you would only like to have is a wish: *dusar*.
+- **needed, necessary** = *ricemes* (modifier, from ri + cemes): That you can't do without: water is necessary for life. That matters a lot is *muk*.
+- **negative** = *lasbik* (modifier, Qualities): Seeing or showing the bad side: an answer, an effect, a person. Opposite: positive.
+- **neighbour** = *trosa* (noun, People & family): A person who lives next to you or very near.
+- **neighbouring** = *motrosa* (modifier, from mo + trosa): Next to it: the neighbouring country.
+- **nervous** = *yabran* (modifier, Qualities): Not calm because something important or dangerous is coming, such as an exam or a competition.
+- **nervousness** = *duyabran* (noun, from du + yabran): Not being calm because something important or dangerous is coming, such as an exam or a competition. Opposite: *duhame*.
+- **network** = *galbek* (noun, Things & ideas): A group of people, computers, roads or other things that are all joined to each other.
+- **never** = *mebas* (modifier, Other): At no time. It already means "not": *pra suni mebas* = he never came. With *nor* (not) as well, the two cancel out. Opposite: *yun*.
+- **new** = *nuf* (modifier, Qualities): Recently made, begun or got; not used before. Not "young" (*hin*), which is for living things. Opposite: *yef*.
+- **new arrival** = *tasun* (noun, from ta + sun): Someone who is coming or has just come.
+- **newness** = *dunuf* (noun, from du + nuf): Being new, or how new something is.
+- **news** = *wambar* (noun, Other): New information about things that have just happened, in the media or from someone you know.
+- **next** = *haglaf* (modifier, Qualities): The one right after, counted from the time or place being talked about: *dir haglaf* = the next day. Counting from now uses the tense vowel (*diru* = tomorrow).
+- **night** = *goce* (noun, Time): The dark part of the day, when people sleep. *goce yas* = good night.
+- **nightly, of the night** = *mogoce* (modifier, from mo + goce): Of the night, or happening every night: nightly sounds, a nightly walk.
+- **no / none (after the noun)** = *cuk* (grammar, Pointing & amount): Not any; zero of them: *kouk cuk foli til* = no dog hit the child. Alone = nobody; nothing = *truk cuk* (*pra cokeri truk cuk* = he ate nothing). Not *nor* (not), which negates the verb.
+- **a nod** = *dusinfer* (noun, from du + sinfer): Moving the head down and up, to say yes or to greet someone.
+- **nod** = *sinfer* (verb, Body): To move your head down and up, to say yes or to greet someone.
+- **noise** = *tonris* (noun, Things & ideas): Sound that is loud or that you don't want to hear.
+- **noisy** = *motonris* (modifier, from mo + tonris): Making much noise or full of it: a noisy street, noisy children. Opposite: *ranlik*.
+- **normal** = *norhan* (modifier, Qualities): The way things are expected to be, with nothing strange or wrong. Common (*mahan*) means found often.
+- **north** = *guhar* (noun, Nature & world): The direction on your left when you face the rising sun in the morning. It is at the top of most maps.
+- **northern** = *moguhar* (modifier, from mo + guhar): In, from or towards the north: the northern border, a northern wind.
+- **nose** = *wous* (noun, Body): The part of the face that you breathe and smell with.
+- **not** = *nor* (grammar, Sentence): Not: right before the verb, negating the action (one per clause): *pra nor sunu* = he won't come. Alone, as an answer, it means "what you said is wrong": *mar bel nor pani*? (didn't you go?) - *nor* = wrong, I went.
+- **notice** = *plahal* (verb, Speaking & thinking): To become aware of something because you see, hear or feel it.
+- **novel** = *gompel* (noun, Things & ideas): A long written story about people and events that aren't real, as a book.
+- **novelist** = *tagompel* (noun, from ta + gompel): Someone who writes novels. Someone who writes texts of any kind is a writer: *taxes*.
+- **number** = *gampas* (noun, Other): A word or sign that says how many, or that names a place in an order: 7, a phone number.
+- **numerical, of number** = *mogampas* (modifier, from mo + gampas): To do with numbers, or given in numbers: numerical order, a numerical code.
+- **nurse** = *kricar* (noun, People & family): A person whose job is to care for ill people, often in a hospital.
+- **nursery, crèche** = *kwitil* (noun, from kwi + til): A place where small children are looked after during the day.
+- **observation** = *dubirxan* (noun, from du + birxan): Watching something carefully for some time, or what you notice by it: the observation of birds, of a child at play.
+- **observe** = *birxan* (verb, Speaking & thinking): To watch something carefully for some time, to learn about it.
+- **observer** = *tabirxan* (noun, from ta + birxan): Someone who watches something carefully to learn about it or to report on it, without taking part. Someone who saw something happen by chance is *distik*.
+- **obvious** = *nablas* (modifier, Qualities): So easy to see or understand that nobody needs to explain it.
+- **of summer** = *mogarmil* (modifier, from mo + garmil): Of the summer, or as in summer: summer clothes.
+- **of the air, aerial** = *mokawa* (modifier, from mo + kawa): Of air, in the air, or seen from the air: an aerial photo.
+- **of the country** = *modek* (modifier, from mo + dek): To do with a country: the country's border, its people. Of a people as a whole is national: *mokruf*.
+- **of the family, domestic** = *mowil* (modifier, from mo + wil): To do with a family or its home: family life, a family meal.
+- **of the sea, marine** = *mogismar* (modifier, from mo + gismar): Living in the sea, or to do with it: marine animals.
+- **of winter** = *mowintal* (modifier, from mo + wintal): Of the winter, or as in winter: a wintry day.
+- **of, for an owner that is a noun** = *xon* (grammar, Nouns): Of, for an owner that is a noun: *kouk xon krak* = the man's dog. A pronoun owner just follows the noun (*kouk mik*).
+- **off** = *rofaf* (modifier, Qualities): Not running, with the power cut: *denur glor se-rofaf* = this light is off. On is *yo-rofaf*. Movement off a surface is *sor*.
+- **an offer** = *dufleder* (noun, from du + fleder): Holding something out to someone who may take it or refuse, or what is held out: an offer of help, of money.
+- **offer** = *fleder* (verb, Handling & doing): To hold something out to someone, who may take it or refuse. Give (*cil*) means they already have it.
+- **official** = *tagas* (noun, from ta + gas): Someone who works for the state and can make decisions in its name.
+- **often** = *yuf* (modifier, Qualities): Many times; happening frequently. After the verb: *mik coker yuf* = I often eat.
+- **oil** = *goil* (noun, Nature & world): A thick, slippery liquid that doesn't mix with water, from plants, animals or under the ground. For cooking, machines and fuel.
+- **oily** = *mogoil* (modifier, from mo + goil): With oil on it or in it, or like oil: oily hands, oily fish.
+- **okay (social word)** = *per* (grammar, Greetings): Okay / all right: agreeing or accepting. A plain answer 'yes' is *yes*.
+- **old** = *yef* (modifier, Qualities): Having existed or been used for a long time. Covers both "not new" (an old house) and "not young" (an old man). Opposite: *nuf* (things), *hin* (living things).
+- **on (on top of)** = *nin* (grammar, Role words): On: on top of something and touching it: *dibuk sin nin gimes* = the book is on the table. Higher up without touching is *sobre*.
+- **one who stays behind** = *tabraxan* (noun, from ta + braxan): Someone who stays when others leave.
+- **online** = *mowanluk* (modifier, from mo + wanluk): On the internet, or done over it: an online shop, an online friend.
+- **only (after the focused word)** = *wef* (grammar, Focus): Only / just: this one and no other. Follows the word or noun phrase it picks out: *mik wef sisi kouk* = only I saw the dog; *mik sisi wef kouk* = I only saw the dog; *mik sisi kouk wef* = I saw only the dog.
+- **open** = *fatar* (verb, Life, events & change): To make something no longer closed.
+- **opened, open** = *rifatar* (modifier, from ri + fatar): Not closed, so that you can go in, look in or use it: an open door, an open shop. Opposite: closed, *ribandul*.
+- **opener** = *glufatar* (noun, from glu + fatar): A tool that opens bottles, tins or letters.
+- **opening** = *dufatar* (noun, from du + fatar): Making something open or becoming open, or the time when it happens: the opening of a door, of a new shop. A space you can go through is *toqge*.
+- **operate** = *pehar* (verb, Other): To make a machine or a system work. Not what a doctor does in a hospital, and not running a company, which is *sanhal*.
+- **operation** = *dupehar* (noun, from du + pehar): Making a machine or a system work, or the way it is running: the operation of a train. Being in charge of a company is *dusanhal*.
+- **operator** = *tapehar* (noun, from ta + pehar): Someone who makes a machine or a system work.
+- **opinion** = *gabin* (noun, Speaking & thinking): What someone thinks about something, which others may see differently. Not a fact (*kawik*).
+- **opponent** = *tapaplus* (noun, from ta + paplus): Someone who is against you or your plan, in a game, in politics or in a talk. Someone who hates you or wants to hurt you is *tusnan*.
+- **opportunity** = *kursak* (noun, Other): A time when you are able to do something you want to do. How likely something is has nothing to do with it.
+- **oppose** = *paplus* (verb, Society): To be against something and speak or act against it.
+- **the opposite** = *dunukwis* (noun, from du + nukwis): Something as different as possible from another, or being so: hot is the opposite of cold. Any way in which two things aren't the same is *difrun*.
+- **opposite** = *nukwis* (modifier, Qualities): As different as possible: hot and cold, up and down.
+- **opposition** = *dupaplus* (noun, from du + paplus): Being against something and speaking or acting against it: opposition to a new law.
+- **or** = *nel* (grammar, Linkers): Or, between nouns or clauses.
+- **order** = *dar* (noun, Things & ideas): An instruction that must be obeyed. Not order in the sense of sequence.
+- **to order, command** = *sedar* (verb, from se + dar): To say that someone must do something, when you have the power to. Asking someone politely is a request: *duprefun*.
+- **ordinal** = *fre* (grammar, Numbers): Ordinal: before a number. *kouk fre fles* = the third dog.
+- **organisation** = *klosuris* (noun, from klo + suris): A group of people that was set up for a purpose and works by its own rules: a sports organisation. Also the way something has been arranged. A group that sells things for money is *war*.
+- **organise** = *suris* (verb, Handling & doing): To plan and arrange people or things so that they work together.
+- **organised** = *risuris* (modifier, from ri + suris): Planned and arranged well: an organised trip.
+- **organiser** = *tasuris* (noun, from ta + suris): Someone who plans and arranges something: the organiser of a competition, of a party.
+- **original** = *mular* (modifier, Qualities): The first one, from before any change or copy was made.
+- **other** = *rus* (modifier, Qualities): Not this one; different or additional. Opposite: same.
+- **otherwise / or else** = *pek* (grammar, Linkers): Otherwise / or else: what follows if the clause before is not done or not true. *cen panu*, *pek kir foli bel* = go, otherwise it'll hit you.
+- **out** = *nir* (modifier, Moving & position): Movement from the inside to the outside: go out, take out. Opposite: *lahil*.
+- **outer, external** = *motrahar* (modifier, from mo + trahar): On the outer side of something, or coming from beyond it: the outer wall, outside help. Opposite: the inner side, *dihal*.
+- **outfit** = *gregapras* (noun, from gre + gapras): Clothes that are worn together.
+- **outside** = *trahar* (noun, Moving & position): The outer side of something, or the place beyond it. Opposite: inside (*dihal*). The direction "out" is *nir*.
+- **over (fraction); divided by** = *cul* (grammar, Numbers): Over: between two numbers, a fraction or division. *flon cul fles* = ⅓; *gros cul fles* = 6 ÷ 3.
+- **owe** = *cehen* (verb, Handling & doing): To have to give money or something else back to someone.
+- **owner** = *tacal* (noun, from ta + cal): The person or group that something belongs to: the owner of a house, a dog, a company.
+- **pack a bag** = *sedelka* (verb, from se + delka): To put things into a bag for a trip.
+- **pack of dogs** = *grekouk* (noun, from gre + kouk): Dogs that live or hunt together.
+- **page** = *walhas* (noun, Things & ideas): One side of a sheet of paper in a book, or one screen of a website.
+- **pain** = *dusaqgel* (noun, from du + saqgel): The bad feeling when something hurts, in the body or the mind: pain in the knee, the pain of a loss. The damage in the body is an injury: *klosaqgel*.
+- **painful** = *mosaqgel* (modifier, from mo + saqgel): That causes pain, in the body or the mind: a painful knee, a painful memory.
+- **painter** = *tapamen* (noun, from ta + pamen): Someone who makes pictures by hand, with paint, a pencil or a pen. Someone who makes any kind of art is an artist: *takarten*.
+- **paper** = *kwarek* (noun, Things & ideas): Thin, flat sheets made mostly from wood, for writing, printing or wrapping. Not a newspaper, and not a study paper.
+- **parent** = *walik* (noun, Other): A mother or a father. All the people you are related to are *wil*.
+- **parental** = *mowalik* (modifier, from mo + walik): To do with parents, or like a parent: parental love, a parental voice.
+- **park** = *karbes* (noun, Places & buildings): An open place in a town with grass and trees, where anyone may walk, sit or play.
+- **part** = *tof* (noun, Things & ideas): A piece or section of a whole.
+- **partner** = *gomban* (noun, People & family): A person you do something together with: in business, in a dance, in a game or in life.
+- **party** = *gidal* (noun, Society): A gathering where people celebrate or have fun together, with food, drink or music. Not a political party.
+- **pass** = *paswil* (verb, Moving & position): To go past or through something and come out beyond it. Not passing a test, and not handing something over.
+- **passenger** = *watril* (noun, People & family): A person who travels in a car, a bus, a train or a plane but doesn't drive it.
+- **passive** = *non* (grammar, Sentence): Passive: at the start, with the object moved to the front: *non til foli* = the child was hit. The doer, if said, takes *sor* after the verb: *non til foli sor kouk* = the child was hit by the dog.
+- **password** = *walen* (noun, Things & ideas): A secret word or number that lets you open a phone, an app or an account.
+- **patience** = *dulabur* (noun, from du + labur): Being able to wait or go on for a long time without getting angry.
+- **patient** = *labur* (modifier, Qualities): Able to wait or go on for a long time without getting angry.
+- **patient, sick person** = *tadrimar* (noun, from ta + drimar): Someone who is ill, whether or not a doctor is treating them. Someone with a wound is hurt: *risaqgel*.
+- **pattern** = *wamun* (noun, Things & ideas): Something that repeats in a way you can see or expect: on cloth, in numbers or in what people do.
+- **pay** = *fuhan* (verb, Society): To give someone money for something you get or owe. Spend (*canfan*) is about using up your money, pay is about who gets it.
+- **pay attention** = *xentan* (verb, Speaking & thinking): To keep your mind on something so that you notice it, with eyes, ears or thoughts. Look (*fan*) is only the eyes.
+- **payment** = *dufuhan* (noun, from du + fuhan): Giving money for something, or the money that is given: payment for the food, for the work. The money you earn is *klosurnal*.
+- **peace** = *dibis* (noun, Society): The time or state in which there is no war or fighting. Not the quiet feeling inside a person.
+- **peaceful** = *modibis* (modifier, from mo + dibis): Without war, fighting or trouble: a peaceful country, a peaceful protest.
+- **peacemaker** = *tadibis* (noun, from ta + dibis): Someone who makes or keeps peace.
+- **pen** = *gluxes* (noun, from glu + xes): A tool to write with, held in the hand: a pen or a pencil.
+- **people** = *drof* (noun, People & family): Persons as a group, in general. One person is *klif*; a nation or a people is *kruf*.
+- **percent (straight after the number)** = *prek* (grammar, Numbers): Out of 100. Straight after the number; of something takes *xon*: *plos pol prek xon kouket suni* = 40% of the dogs came. Not used after a noun as its count. Compare *cul* (over), which makes any other fraction or a ratio.
+- **to perfect** = *frahutan* (verb, from fra + hutan): To make something so good that nothing is wrong or missing: perfect a jump, a recipe.
+- **perfect** = *hutan* (modifier, Qualities): So good that nothing is wrong or missing.
+- **perfection** = *duhutan* (noun, from du + hutan): Being so good that nothing is wrong or missing.
+- **perform** = *brexar* (verb, Handling & doing): To do something for people to watch or hear: a play, a song, a gymnastics routine.
+- **performance** = *dubrexar* (noun, from du + brexar): Doing something for people to watch or hear: a concert, a play, a gymnastics routine.
+- **performer** = *tabrexar* (noun, from ta + brexar): Someone who does something for people to watch or hear: an actor, a singer, a dancer, a gymnast.
+
+END OF FILE

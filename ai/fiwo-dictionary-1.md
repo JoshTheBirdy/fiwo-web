@@ -1,0 +1,282 @@
+# Fiwo dictionary, part 1 of 8: "a" to "century"
+
+Every word with its definition, in order of the English. Fiwo is a constructed language by Joshua Leon Arkema Barends. CC BY 4.0. Language data of 26 December 2026. All files: https://fiwo-web.com/llms.txt. This file is complete when its last line is END OF FILE.
+
+- **a / some (after the noun)** = *ran* (grammar, Nouns): A / some: after a noun that is new to the listener. *kouk ran* = a dog. No word = "the".
+- **ability** = *gapa* (noun, Other): Being able to do something, because you have the skill, the strength or the means. A skill you learned by practice is *waskil*.
+- **about (approximate)** = *gun* (grammar, Numbers): About: before a number, makes it approximate. *gun flon pol* = about ten.
+- **about, on a topic (role word)** = *cof* (grammar, Role words): Role word: the noun after it is the topic: *dibuk cof kouk* = a book about the dog. Not "about" before a number, which is *gun*.
+- **above, over (role word)** = *sobre* (grammar, Role words): Role word: higher than the noun after it, not touching: *kemun sin sobre kasda* = the moon is above the house. On (touching) = *nin*.
+- **accept** = *pabil* (verb, Other): To take something that is offered, or to agree that something is so or must be so. Opposite: *sinhar*.
+- **acceptance** = *dupabil* (noun, from du + pabil): Taking what is offered, or agreeing that something is so or must be so. Opposite: refusal, *dusinhar*.
+- **accident** = *dorgan* (noun, Life, events & change): Something bad that happens without anyone wanting it, often with people hurt or things broken.
+- **accidental** = *modorgan* (modifier, from mo + dorgan): Like an accident: something bad that nobody meant to happen: accidental damage, an accidental fall.
+- **achieve** = *sogral* (verb, Handling & doing): To reach something you worked for, such as a goal or a dream.
+- **achievement** = *klosogral* (noun, from klo + sogral): Something you reached by working for it, such as a prize, a degree or a new skill.
+- **across** = *matras* (modifier, Moving & position): From one side to the other: across a road, a river or a room. Through the inside of something is *rabef*.
+- **to act (in a film or play)** = *sekwaben* (verb, from se + kwaben): To play a part in a film or a play. Showing something to an audience in general, also music or sport, is *brexar*.
+- **action, act** = *dufal* (noun, from du + fal): Something that someone does. Something that happens, whether or not anyone does it, is an event: *dufacan*.
+- **activity** = *gawe* (noun, Society): Something people do for a purpose or for fun, often planned and done together: a school activity, an outdoor activity.
+- **actor** = *kwaben* (noun, People & family): A person who plays someone else in a film or a play. For men and women.
+- **adapt** = *caltal* (verb, Life, events & change): To change so that you fit a new place, job or situation.
+- **adaptation** = *ducaltal* (noun, from du + caltal): Changing so that you fit a new place, job or situation, or a change made for that.
+- **add** = *borban* (verb, Handling & doing): To put something with other things, so that there is more. In maths too.
+- **addition** = *duborban* (noun, from du + borban): Putting something with other things so that there is more, or what is put there: addition in maths, a new addition to the family.
+- **address** = *tunwar* (noun, Things & ideas): The words and numbers that say where someone lives or where a website is.
+- **admit** = *cotar* (verb, Speaking & thinking): To say that something is true though you would rather not. Not letting someone in.
+- **adult** = *draxen* (noun, People & family): A person who is fully grown. Opposite: child (*til*).
+- **advantage** = *tentak* (noun, Things & ideas): Something that puts you in a better position than others.
+- **to advertise** = *seklamik* (verb, from se + klamik): To make something known with advertisements, so that people buy it or come to it.
+- **advertisement** = *klamik* (noun, Things & ideas): A picture, a video or words that try to make people buy or do something.
+- **advice** = *klosablis* (noun, from klo + sablis): What someone says you should do: advice from a doctor, from a friend. An idea you put forward more lightly is *klosakes*.
+- **advise** = *sablis* (verb, Speaking & thinking): To tell someone what you think they should do.
+- **adviser** = *tasablis* (noun, from ta + sablis): Someone who tells others what they think they should do, as a job or not.
+- **after (+ noun); raf plen + clause** = *raf* (grammar, Role words): After + noun (*raf fles* = after three). Before a clause: *raf plen*.
+- **afternoon** = *wardef* (noun, Time): The part of the day between noon and evening.
+- **again** = *lak* (modifier, Qualities): Again: one more time, as before. Follows the verb (Look Left): *pra suni lak* = he came again. Not back to a place (*yak* or a verb), and not often (*yuf* = many times).
+- **against (role word)** = *kilaf* (grammar, Role words): Role word: opposing or touching: *mik sin kilaf kir* = I'm against it; *pra belbari kilaf krak* = he fought against the man.
+- **age** = *duyef* (noun, from du + yef): How long a person has lived or a thing has existed. Being young is youth: *duhin*.
+- **agree** = *xagris* (verb, Other): To have the same opinion as someone, or to say yes to a plan. To go against it is *paplus*.
+- **agreement** = *duxagris* (noun, from du + xagris): Having the same opinion, or what people have agreed on. One written down and signed is *gontas*.
+- **air** = *kawa* (noun, Other): What we breathe, and what fills the space around us. Moving air is *kriha*.
+- **airport** = *dishak* (noun, Places & buildings): The place where planes land and leave, and where you get on them.
+- **alarm** = *gluciqgas* (noun, from glu + ciqgas): Something that warns you with a sound or a light.
+- **alcohol** = *galgas* (noun, Things & ideas): Any drink that can make you drunk, such as beer or wine.
+- **alcoholic (with alcohol in it)** = *mogalgas* (modifier, from mo + galgas): With alcohol in it: alcoholic drinks.
+- **all (after the noun)** = *gil* (grammar, Pointing & amount): Every one of a group, or the whole of something, taken together: *kouk gil* = all dogs. Alone = everyone (*gil catani* = everyone died); everything = *truk gil*. *kouk yo-gil* = not all dogs.
+- **all the neighbours** = *gretrosa* (noun, from gre + trosa): All the people who live near you, seen as one group.
+- **allow** = *pirmil* (verb, Other): To let someone do something, or let something happen. To make it possible is to enable: *franunxik*.
+- **allowed** = *ripirmil* (modifier, from ri + pirmil): That you may do, have or use: phones are not allowed here.
+- **almost** = *lek* (modifier, Qualities): Close to something but not reaching it. Follows the word it limits: "he came almost" = he almost came; "all almost" = almost all. Exactly that much is *nef*.
+- **already** = *man* (modifier, Time): Done or true by now, often sooner than expected: he is here already. Opposite: *lur*, for what has not changed yet.
+- **also (after the focused word)** = *yur* (grammar, Focus): Also / too: this one as well as others. Follows the word or phrase it adds: *mik yur sisi kouk* = I saw the dog too (as well as others); *mik sisi kouk yur* = I saw the dog too (as well as other things).
+- **although** = *fif* (grammar, Linkers): Although: the clause after it is true but doesn't stop the main clause.
+- **always** = *yun* (modifier, Time): At every time, with no exception. After the verb, like the other how-often words. Opposite: *mebas*.
+- **amount** = *dandil* (noun, Measuring): How much or how many of something there is.
+- **analyse** = *finxil* (verb, Speaking & thinking): To look at the parts of something carefully, to understand how it works or what it means.
+- **analysis** = *dufinxil* (noun, from du + finxil): Looking closely at the parts of something to understand it: an analysis of the numbers, of a poem.
+- **analyst** = *tafinxil* (noun, from ta + finxil): Someone who looks closely at the parts of something to understand it: numbers, news, a game.
+- **and (clauses)** = *dos* (grammar, Linkers): And, joining clauses. Nouns use *pal*.
+- **and (nouns)** = *pal* (grammar, Linkers): And, joining nouns: *kouk pal til* = the dog and the child. Clauses use *dos*.
+- **anger** = *duralas* (noun, from du + ralas): The strong bad feeling you have when someone did something wrong or unfair.
+- **to anger** = *fraralas* (verb, from fra + ralas): To make someone angry.
+- **angry** = *ralas* (modifier, Qualities): Having a strong bad feeling because someone did something wrong or unfair.
+- **animal** = *kwanan* (noun, Animals): A living creature that moves and feels, other than a human. The general word.
+- **animal-like, of animals** = *mokwanan* (modifier, from mo + kwanan): Of animals, or like an animal: animal sounds, an animal fear.
+- **announce** = *flawan* (verb, Society): To tell people something officially or in public.
+- **announcement** = *kloflawan* (noun, from klo + flawan): What is told to people officially or in public: an announcement at a station.
+- **answer** = *cacar* (verb, Speaking & thinking): To say or write something back to a question or to someone who spoke to you. Finding what ends a problem is solve (*puhal*).
+- **answer (to a sum)** = *klocustan* (noun, from klo + custan): The number you get when you calculate.
+- **an answer, reply** = *ducacar* (noun, from du + cacar): Answering, or what you say or write back when someone asks or speaks to you. What ends a problem is a solution: *klopuhal*.
+- **any / whichever (after the noun)** = *flaf* (grammar, Pointing & amount): Any / whichever: it doesn't matter which one. Follows the noun like the pointing words: *kouk flaf* = any dog; alone = anyone; *truk flaf* = anything. *dif flaf* = anywhere; *wak flaf* = any time. In questions and negatives use *klif ran* (person) or *truk ran* (thing): *mar bel sisi klif ran*? = did you see anyone?
+- **anyway (sentence start)** = *niwe* (grammar, Linkers): First in the sentence: in spite of what was just said: *niwe mik pani* = I went anyway.
+- **apologise** = *paskul* (verb, Speaking & thinking): To tell someone that you are sorry for what you did.
+- **apology** = *dupaskul* (noun, from du + paskul): Telling someone that you are sorry for what you did, or the words you use.
+- **app** = *kablik* (noun, Things & ideas): A program made for one use, that you open on a phone or computer.
+- **appear** = *cabir* (verb, Life, events & change): To come into view.
+- **appearance** = *ducabir* (noun, from du + cabir): Coming into view: the appearance of the first star. The shape of something is its *gorna*.
+- **apple** = *wanten* (noun, Things & ideas): A round fruit, red, green or yellow, that is hard and white inside.
+- **area** = *kinta* (noun, Places & buildings): A part of a place or country, without exact borders.
+- **argue** = *pahes* (verb, Speaking & thinking): To speak against each other because you don't agree, often in anger.
+- **argument** = *dupahes* (noun, from du + pahes): Speaking against each other because you don't agree, often in anger. With force instead of words it is a fight: *dubelbar*. A thought that supports an opinion is *galan*.
+- **arm** = *deran* (noun, Body): The part of the body from the shoulder to the hand (*gran*).
+- **army** = *karpin* (noun, Society): A country's organised group of soldiers.
+- **around** = *hadrel* (modifier, Moving & position): In a circle about something, or along its outside: walk around the lake. Not "about" with a number, which is *gun*.
+- **arrange** = *xarfel* (verb, Handling & doing): To put things in a certain order, or to agree on when and how something will happen.
+- **arrangement** = *duxarfel* (noun, from du + xarfel): Putting things in order or agreeing on when and how, or the way things are put: the arrangement of the chairs, arrangements for a trip.
+- **arrival** = *dusun* (noun, from du + sun): Coming to a place, or the time when someone or something comes: the arrival of the train, of spring. Opposite: *ducur*.
+- **art** = *karten* (noun, Other): Pictures, music, books and other things people make for their beauty or meaning. Also the making of them.
+- **article** = *drigal* (noun, Things & ideas): A piece of writing on one subject, in a newspaper, magazine or website, or on its own. Includes essays.
+- **artist** = *takarten* (noun, from ta + karten): Someone who makes art of any kind: pictures, music, stories, dance.
+- **artistic** = *mokarten* (modifier, from mo + karten): To do with art, or good at it.
+- **as, in the role of (role word)** = *yek* (grammar, Role words): Role word: the job or part someone has: *mik fon yek dapif* = I work as a doctor. Being like something without being it is *mo-*.
+- **ask** = *prefun* (verb, Speaking & thinking): To put a question to someone to get an answer or information.
+- **asleep, sleeping** = *mosoxan* (modifier, from mo + soxan): In a state of sleep: a sleeping dog.
+- **assume** = *pones* (verb, Speaking & thinking): To take something as true without having checked it.
+- **assumption** = *dupones* (noun, from du + pones): Taking something as true without checking it, or what you take as true in this way.
+- **astronomer** = *tadedrel* (noun, from ta + dedrel): Someone who studies the stars.
+- **at / in** = *kron* (grammar, Role words): At / in: a place or a time. *kron fles* = at three o'clock.
+- **athlete** = *takelmaf* (noun, from ta + kelmaf): Someone who does sport, for fun or as a job: a gymnast, a runner, a swimmer.
+- **an attack** = *dusacir* (noun, from du + sacir): Starting to use force against someone or something: an attack on a city, a dog's attack.
+- **attack** = *sacir* (verb, Handling & doing): To start using force against someone or something, to hurt or beat them.
+- **attacker** = *tasacir* (noun, from ta + sacir): The person or animal that attacks someone or something.
+- **attempt** = *dufawal* (noun, from du + fawal): Trying to do something, whether or not it works: her third attempt. The strength you put into it is *duforkar*.
+- **attention** = *duxentan* (noun, from du + xentan): Keeping your mind, eyes or ears on something: the work needs all your attention.
+- **attentive** = *moxentan* (modifier, from mo + xentan): Keeping your mind on something, so that you notice what happens: an attentive student, an attentive waiter.
+- **attitude** = *tugif* (noun, Speaking & thinking): The way someone thinks and feels about something, as it shows in how they act.
+- **audience** = *warxak* (noun, People & family): The people who watch, listen to or read something.
+- **aunt** = *daye* (noun, People & family): The sister of your mother or father, or the wife of your uncle.
+- **autumn** = *kwarif* (noun, Time): The season after summer, when leaves fall. Opposite: *trabin*.
+- **average** = *mabrik* (modifier, Measuring): In the middle: what you get when you share the total equally, or not better or worse than most.
+- **avoid** = *binsen* (verb, Handling & doing): To keep away from something, or make sure it doesn't happen to you.
+- **away** = *lef* (modifier, Moving & position): Moving to a greater distance from here or from something: go away, run away. Opposite: *yak*, to where it was.
+- **baby** = *drakir* (noun, People & family): A very young child, too young to walk or talk.
+- **back** = *yak* (modifier, Body): The rear part of something, or the place behind it, as a relation noun: *kron du-yak xon garpul* = behind the tree. The body part is the same word. After a verb of movement: back to where it was.
+- **bad** = *malis* (modifier, Qualities): Of low quality, harmful, or wrong in a moral sense; the general word for disapproval. Opposite: *yas*.
+- **badness** = *dumalis* (noun, from du + malis): Being of low quality, harmful, or wrong in a moral sense. Opposite: *duyas*.
+- **bag** = *delka* (noun, Things & ideas): A soft container for carrying things, open at the top or closed. Includes a backpack.
+- **baker** = *tatrodis* (noun, from ta + trodis): Someone who bakes or sells bread.
+- **bakery** = *kwitrodis* (noun, from kwi + trodis): A place where bread is made or sold.
+- **balance** = *dansul* (noun, Things & ideas): When weight or things are spread evenly, so that nothing falls or becomes too much.
+- **to balance** = *sedansul* (verb, from se + dansul): To keep yourself or something steady so that it doesn't fall, or to give two things the right share: balance on one leg, balance work and rest.
+- **balanced** = *modansul* (modifier, from mo + dansul): With everything in the right amount, so that nothing is too much: a balanced meal, a balanced life.
+- **ball** = *gedef* (noun, Handling & doing): A round thing that you throw, kick or hit in a game.
+- **bank (place for money)** = *kwitrin* (noun, from kwi + trin): A business that keeps people's money safe and lends money, or its building.
+- **banker, accountant** = *tatrin* (noun, from ta + trin): Someone whose work is with money.
+- **base** = *preis* (verb, Other): To build something on a starting point, such as a fact, an idea or a story: a film based on a book.
+- **basic** = *hican* (modifier, Qualities): Being the part that everything else is built on, so it comes first. Not simple.
+- **bathroom, washing place** = *kwiflapal* (noun, from kwi + flapal): A room or place to wash yourself or to wash things.
+- **battery** = *tebrif* (noun, Things & ideas): A thing that stores electricity, for a phone, a car or a toy.
+- **battlefield** = *kwiwoir* (noun, from kwi + woir): A place where a battle or a war is fought.
+- **be** = *sin* (verb, Life, events & change): To be: one verb, told apart by what follows. A noun or number = what something is (*glor sin kouk* = this is a dog; *mik sin wos flon* = I'm 21). A role phrase = where it is (*kouk sini nin kasda* = the dog was on the house). Nothing = that it exists (*kouk sin* = there is a dog). A place always takes its role word (*kron gok* = at home). Qualities don't use it: *kasda seyar* = the house is big.
+- **be born** = *bormin* (verb, Life, events & change): To come into life from a mother. With an object: to bring a child into life, give birth to.
+- **be old; to age** = *seyef* (verb, from se + yef): To have lived or existed for a long time: my grandfather is old, the house is old.
+- **beach** = *wibla* (noun, Nature & world): The flat land of sand or small stones beside the sea or a lake.
+- **bear** = *dobe* (noun, Animals): A big, heavy wild animal with thick hair that sleeps through the winter.
+- **beat** = *pencer* (verb, Handling & doing): To win against someone in a game or a fight.
+- **beautiful** = *yuraf* (modifier, Qualities): Very pleasing to look at or listen to. Includes pretty and handsome.
+- **beauty** = *duyuraf* (noun, from du + yuraf): Being very pleasing to look at or listen to: the beauty of the sea, of a song. Opposite: ugliness, *duyaglek*.
+- **because of + noun** = *cik* (grammar, Role words): Because of + noun. Before a clause: *cik plen*.
+- **become** = *por* (verb, Life, events & change): To start to be something, or to get a quality: become a doctor, become big.
+- **bed** = *glusoxan* (noun, from glu + soxan): Something made to sleep on, for a person or an animal.
+- **bedroom, sleeping place** = *kwisoxan* (noun, from kwi + soxan): A room or place where people or animals sleep.
+- **beer** = *dertek* (noun, Things & ideas): A yellow or brown drink with alcohol made from grain, with small bubbles.
+- **before (+ noun); pef plen + clause** = *pef* (grammar, Role words): Before + noun (*pef wokoflon* = before Monday). Before a clause: *pef plen*.
+- **begin** = *xer* (verb, Life, events & change): To start doing something. Its end is *tendus*.
+- **beginner** = *taxer* (noun, from ta + xer): Someone who has just started with something.
+- **beginning, start** = *duxer* (noun, from du + xer): The time, place or act with which something starts. Opposite: *tendus*.
+- **being, existence** = *dusin* (noun, from du + sin): That something or someone is there at all, or the way they are: the existence of life, the existence of a problem. Being alive is *klaif*.
+- **belief** = *dublibur* (noun, from du + blibur): Taking something as true, or what you take as true: belief in God, old beliefs.
+- **believe** = *blibur* (verb, Speaking & thinking): To hold something as true, without knowing for sure. Knowing is *cas*.
+- **believer** = *tablibur* (noun, from ta + blibur): Someone who believes in something: in God, in an idea, in a person.
+- **bell** = *gontik* (noun, Things & ideas): A metal thing that rings when you hit or shake it, or the button at a door.
+- **belong** = *belten* (verb, Society): To be someone's property, or to be part of a group or kind.
+- **a bend** = *dufublar* (noun, from du + fublar): The place where something isn't straight, or making it so: a bend in the road, a bend of the knees.
+- **bend** = *fublar* (verb, Handling & doing): To make something straight stop being straight, without breaking it. Also of your body.
+- **beneficial** = *moklaba* (modifier, from mo + klaba): Doing you good, or giving you something useful: a beneficial change.
+- **benefit** = *klaba* (noun, Other): Something good that you get from a thing or an action. Money left over from business is *krumaf*.
+- **benefit** = *seklaba* (verb, from se + klaba): To do someone good, or to be useful to them.
+- **bent** = *rifublar* (modifier, from ri + fublar): No longer straight, because something bent it: a bent wire, bent knees. Opposite: *mushak*.
+- **between, among (role word)** = *midun* (grammar, Role words): Role word: in the space or time separating two things, or in a group: *mik sin midun kasda pal garpul* = I'm between the house and the tree; *midun fles pal her* = between three and five.
+- **bicycle** = *wisek* (noun, Moving & position): A vehicle with two wheels that you move with your legs.
+- **big** = *yar* (modifier, Qualities): Large in size, in any direction. For height use *yal*, for length *lof*. Opposite: *nol*.
+- **bird** = *tunyal* (noun, Animals): An animal with feathers and two wings. Most of them can fly.
+- **bird's nest, birdhouse** = *kwitunyal* (noun, from kwi + tunyal): A place where birds live: a nest, a cage.
+- **birth** = *dubormin* (noun, from du + bormin): Being born, or bringing a child or a young animal into the world: the birth of a son. Opposite: *ducatan*.
+- **birthplace** = *kwibormin* (noun, from kwi + bormin): The place where someone was born, or where something began.
+- **a bite** = *duxurder* (noun, from du + xurder): Cutting into something with the teeth, or one time that it happens: a dog's bite.
+- **bite** = *xurder* (verb, Body): To cut into something with your teeth.
+- **black** = *mel* (modifier, Qualities): The colour of night and coal; the darkest colour.
+- **blame** = *sopel* (verb, Speaking & thinking): To say or think that someone is the reason for something bad.
+- **blame (noun)** = *dusopel* (noun, from du + sopel): Saying or thinking that someone is the reason for something bad: she got the blame.
+- **to bleed** = *segahun* (verb, from se + gahun): To lose blood: my finger is bleeding.
+- **blind** = *franaqker* (verb, from fra + naqker): To make someone unable to see, for a moment or for good: the sun blinded me.
+- **blind** = *naqker* (modifier, Body): Not able to see.
+- **blindness** = *dunaqker* (noun, from du + naqker): Not being able to see.
+- **blood** = *gahun* (noun, Body): The red liquid that the heart pumps through the body.
+- **bloody** = *mogahun* (modifier, from mo + gahun): With blood on it, full of blood, or with much blood lost: a bloody knee, a bloody war.
+- **bloom** = *sekipul* (verb, from se + kipul): To open its flowers, as a plant does.
+- **a blow** = *dufol* (noun, from du + fol): Hitting someone or something, or one time that it happens.
+- **blow** = *ploun* (verb, Handling & doing): To push air out of the mouth, or to move as the wind does.
+- **blue** = *nasrak* (modifier, Qualities): The colour of a clear sky in the daytime.
+- **body** = *gle* (noun, Body): The whole physical form of a person or animal. Not the mind (*tenme*).
+- **bomb** = *kubrul* (noun, Society): A weapon that breaks apart with great force and fire.
+- **to bomb** = *sekubrul* (verb, from se + kubrul): To attack a place with bombs.
+- **bone** = *wesef* (noun, Body): One of the hard parts inside the body that hold it up.
+- **book** = *dibuk* (noun, Things & ideas): A set of written pages bound together, or a long written work.
+- **border** = *dordal* (noun, Places & buildings): The line where one country or area ends and the next begins.
+- **border on** = *sedordal* (verb, from se + dordal): To lie next to another country or piece of land.
+- **borrow** = *xishar* (verb, Handling & doing): To take and use something that belongs to someone else, and give it back later.
+- **borrower** = *taxishar* (noun, from ta + xishar): Someone who borrows something and must give it back: of a book, of money from a bank.
+- **both (after the noun)** = *bofe* (grammar, Pointing & amount): The two together: *kouk bofe* = both dogs. Alone = both people; *truk bofe* = both things.
+- **bottle** = *glotek* (noun, Things & ideas): A tall container with a thin neck, for water, milk or oil.
+- **bottom** = *wotal* (noun, Other): The lowest part of something, or the place below it, as a relation noun: *kron wotal xon gohil* = at the bottom of the hill. Opposite: *tuma*.
+- **bowl** = *wamek* (noun, Things & ideas): A deep round thing that you put soup, rice or fruit in.
+- **box** = *depa* (noun, Things & ideas): A container with straight sides and mostly a lid, for keeping or carrying things.
+- **boy** = *toik* (noun, People & family): A male child. A child of either sex is *til*. Opposite: *glite*.
+- **brain** = *derber* (noun, Body): The organ inside the head that thinks, feels and controls the body.
+- **branch** = *gusnen* (noun, Nature & world): A part of a tree that grows out from the middle and holds the leaves.
+- **brave** = *malyen* (modifier, Qualities): Doing what must be done although you are afraid.
+- **bravery, courage** = *dumalyen* (noun, from du + malyen): Doing what must be done although you are afraid.
+- **bread** = *trodis* (noun, Things & ideas): A food made from flour and water and baked.
+- **break** = *brekil* (verb, Handling & doing): To go into pieces or stop working because of force or damage. With an object: to make that happen. Not breaking a rule.
+- **a break, breakage** = *dubrekil* (noun, from du + brekil): Breaking, or the place where something is broken: a break in a bone, in a pipe. Also when a machine stops working. Time off from work is a rest: *dusistir*.
+- **a breath, breathing** = *dubesnir* (noun, from du + besnir): Taking air in and letting it out, or one time that you do it: slow breathing, a deep breath.
+- **breathe** = *besnir* (verb, Body): To take air into your body and let it out again.
+- **bridge** = *derpul* (noun, Places & buildings): Something built over a river or a road so that you can get to the other side.
+- **bright** = *modenur* (modifier, from mo + denur): Giving or having a lot of light: a bright star, a bright room, a bright colour. Opposite: *nultin*.
+- **bring** = *col* (verb, Handling & doing): To carry or take something here, towards the speaker.
+- **bring about** = *frafacan* (verb, from fra + facan): To make something happen on purpose: bring about a change.
+- **bring back to life** = *fraxebir* (verb, from fra + xebir): To make someone or something live again: revive a plant, a language.
+- **bring closer** = *framicin* (verb, from fra + micin): To make something nearer: bring your chair closer.
+- **bring into view** = *fracabir* (verb, from fra + cabir): To make something come into view: turning on the lamp brought the room into view.
+- **bring to agreement** = *fraxagris* (verb, from fra + xagris): To make people agree who didn't before: she brought the two sides together.
+- **bring together** = *fraprabal* (verb, from fra + prabal): To make people meet: the party brought old friends together.
+- **broken** = *ribrekil* (modifier, from ri + brekil): In pieces, or not working any more, because of force or damage: a broken cup, a broken phone, a broken leg.
+- **broken piece** = *klobrekil* (noun, from klo + brekil): A piece of something that broke.
+- **brother** = *kersan* (noun, People & family): A boy or man who has the same parents as you. A girl or woman is: *wisdas*.
+- **brown** = *maxun* (modifier, Qualities): The colour of wood, earth or coffee.
+- **build** = *banan* (verb, Handling & doing): To make a house or another structure by putting parts together. Making in general is *san*.
+- **builder** = *tabanan* (noun, from ta + banan): Someone who builds houses, bridges or other structures.
+- **building** = *klobanan* (noun, from klo + banan): Something with walls and a roof that stays in one place, such as a house, a school or a shop. A bridge or a road doesn't count. One where people live is *kasda*.
+- **bunch of flowers** = *grekipul* (noun, from gre + kipul): Flowers held or tied together.
+- **bunch of keys** = *gredifrak* (noun, from gre + difrak): Keys that are kept together on a ring.
+- **burial** = *dufenler* (noun, from du + fenler): Putting something or someone in the ground and covering it with earth, or the event at which it is done.
+- **to burn** = *seklanar* (verb, from se + klanar): To be on fire: the house burns, the wood burns well. The heat and flames are *klanar*.
+- **bury** = *fenler* (verb, Life, events & change): To put something or someone in the ground and cover it with earth.
+- **bus** = *dopas* (noun, Things & ideas): A large road vehicle that carries many people who pay to ride.
+- **business** = *dicaf* (noun, Other): Making, buying and selling things to earn money. One firm that does this is *war*.
+- **businessperson** = *tadicaf* (noun, from ta + dicaf): Someone who does business: who owns, starts or leads a company, or buys and sells for a living.
+- **busy** = *masmul* (modifier, Qualities): Having a lot to do, so there is little free time. Not a crowded place.
+- **but** = *xuf* (grammar, Linkers): But, between clauses.
+- **butcher** = *takarle* (noun, from ta + karle): Someone who cuts and sells meat.
+- **button** = *dolban* (noun, Things & ideas): A small thing you press to make something work, or that holds clothes closed.
+- **buy** = *cindar* (verb, Handling & doing): To get something by paying money.
+- **buyer, customer** = *tacindar* (noun, from ta + cindar): Someone who buys something: a customer in a shop, the buyer of a house. Opposite: seller, *taxisel*.
+- **by way of (the path; role word)** = *plik* (grammar, Role words): Role word: the noun after it is the way the movement goes by, passed through, along or over between the start (*sor*) and the end (*tes*): *mik pani plik daswa* = I went through the door; *mik soli plik kamis* = I walked along the road. A direction modifier after the verb says which way when needed (*mik soli matras plik kamis* = across the road).
+- **café** = *kwikofir* (noun, from kwi + kofir): A place where people go to drink coffee.
+- **cake** = *kasdel* (noun, Things & ideas): A sweet, soft food made with flour, eggs and sugar, often for a birthday.
+- **calculate** = *custan* (verb, Speaking & thinking): To work out an answer with numbers. Only saying how many there are is count (*se-gampas*).
+- **calculation** = *ducustan* (noun, from du + custan): Working out an answer with numbers, or the steps you take to get it.
+- **calculator** = *glucustan* (noun, from glu + custan): A machine or an app for working out answers with numbers.
+- **a call** = *duxul* (noun, from du + xul): Calling someone, by phone or with your voice, or one time that you do it. A short written or spoken note is *grixal*.
+- **call** = *xul* (verb, Life, events & change): To call someone with the voice or by phone.
+- **call here, attract** = *frasun* (verb, from fra + sun): To make someone or something come: call a doctor here, attract tourists.
+- **caller** = *taxul* (noun, from ta + xul): The person who calls, by phone or by voice.
+- **to calm** = *frahame* (verb, from fra + hame): To make someone or something calm: calm a child, a horse.
+- **calm** = *hame* (modifier, Qualities): Quiet inside, not worried, angry or excited. Also of the sea and the weather.
+- **calmness, calm** = *duhame* (noun, from du + hame): Being quiet inside, not worried or angry: the calm of the sea, the calmness of an old teacher. Having no sound is silence: *duranlik*.
+- **camera** = *gahir* (noun, Things & ideas): A device for taking photos or videos. Includes the one in a phone.
+- **camp** = *kambik* (noun, Society): A place where people stay for a short time, often in tents.
+- **to camp** = *sekambik* (verb, from se + kambik): To stay in a camp or sleep in a tent for a short time.
+- **camper** = *takambik* (noun, from ta + kambik): Someone who stays in a camp or a tent for a short time.
+- **can (after the verb)** = *bok* (grammar, Mood): Can / is able to: ability. Right after the verb: *til xes bok* = the child can write; *til xes yo-bok* = the child can't write. Permission is *sos*.
+- **cancer** = *gansak* (noun, Body): A serious illness in which parts of the body grow in a way they shouldn't.
+- **capital** = *grapir* (noun, Places & buildings): The city where the government of a country sits.
+- **car** = *klar* (noun, Things & ideas): A road vehicle with an engine, usually for a few people.
+- **car park, garage** = *kwiklar* (noun, from kwi + klar): A place where cars are kept or parked.
+- **card** = *kardir* (noun, Things & ideas): A small flat piece of stiff paper or plastic: for a game, a bank, a birthday or for learning words.
+- **care (looking after)** = *duxaker* (noun, from du + xaker): What you do to keep a person, an animal or a thing well and safe. The feeling that something matters to you is concern: *dubarhan*.
+- **care about** = *barhan* (verb, Speaking & thinking): To feel that someone or something matters to you, and to think about how they are. Looking after them is *xaker*.
+- **career** = *karil* (noun, Society): The work someone builds up over many years of their life.
+- **carer** = *taxaker* (noun, from ta + xaker): Someone who looks after a person or an animal, at home or as a job. One trained for it in a hospital is *kricar*.
+- **caring** = *mobarhan* (modifier, from mo + barhan): Showing that others matter to you: a caring mother, caring words.
+- **carpenter** = *tadrater* (noun, from ta + drater): Someone who makes things from wood.
+- **carrier** = *tacebar* (noun, from ta + cebar): A person or an animal that carries something from place to place, also one that carries an illness.
+- **carry** = *cebar* (verb, Handling & doing): To hold something while moving it from place to place.
+- **case** = *kleis* (noun, Other): One example of something happening: in this case, in most cases. Not a box, and not a case in court (*draya*).
+- **cat** = *katrul* (noun, Animals): A small animal with soft hair and a long tail that people keep at home. It catches mice.
+- **catch** = *paswan* (verb, Handling & doing): To get hold of something or someone that is moving or trying to get away. Not catching an illness.
+- **cause** = *cos* (verb, Life, events & change): To make something happen, often in an indirect way: smoking causes cancer. The reason is *galan*.
+- **a cause** = *ducos* (noun, from du + cos): What makes something happen: the cause of the fire. Why someone does or thinks something is *galan*.
+- **celebrate** = *pelas* (verb, Life, events & change): To do something special because of a happy event or an important day.
+- **celebrate at a party** = *segidal* (verb, from se + gidal): To hold a party or enjoy yourself at one.
+- **celebration** = *dupelas* (noun, from du + pelas): Doing something special because of a happy event or an important day. The gathering of people for it is *gidal*.
+- **celebrity** = *tamalhir* (noun, from ta + malhir): Someone who is famous.
+- **cell** = *tesul* (noun, Nature & world): The smallest living part that every plant, animal and person is made of.
+- **cemetery** = *kwifenler* (noun, from kwi + fenler): A place where the dead are buried.
+- **centimetre** = *wentif* (noun, Measuring): A unit of length, cm. There are 100 in a metre (*gimeta*).
+- **central** = *modedal* (modifier, from mo + dedal): In the middle, or the one that everything turns around.
+- **century** = *tencar* (noun, Time): A hundred years.
+
+END OF FILE

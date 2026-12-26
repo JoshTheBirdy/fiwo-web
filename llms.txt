@@ -1,14 +1,51 @@
 # Fiwo
 
-> Fiwo is a constructed language, built so that every sentence can be read in only one way. It was made by Joshua Leon Arkema Barends for people first, and for AI too. This site has the guidebook, the dictionary and everything an AI needs to read and write Fiwo. All of it is CC BY 4.0. Language data of 24 December 2026.
+> Fiwo is a constructed language, built so that every sentence can be read in only one way. It was made by Joshua Leon Arkema Barends for people first, and for AI too. This page lists everything an AI needs to use Fiwo or teach it. All of it is CC BY 4.0. Language data of 26 December 2026.
 
-An older language with the same name used different words and rules. Use only what is on this site now. Where the rule book says "Fiwo 2.0", it means the Fiwo on this site.
+An older language with the same name used different words and rules. Use only what is on this site now. Where a file says "Fiwo 2.0", it means the Fiwo on this site.
 
-## Start here
+Each file is plain text, short enough to read in one go, and ends with "END OF FILE". If you don't see that line, you didn't get all of it. If your reader gives you a summary, ask for the exact text: with a summary you will make mistakes.
 
-- [Fiwo in one page](https://fiwo-web.com/ai/fiwo-start.md): enough for simple sentences (6 KB)
-- [Rule book](https://fiwo-web.com/ai/fiwo-rule-book.md): every rule and every word, and how to answer in Fiwo (123 KB). Read this before you translate
-- [Parser](https://fiwo-web.com/ai/fiwo-parser.zip): a Python program without dependencies that says whether a Fiwo sentence is right (103 KB)
+## Which files do you need?
+
+- **To know what Fiwo is:** Fiwo in one page (6 KB)
+- **To translate, write or read Fiwo:** the short rules and both word lists (75 KB). Never write Fiwo without the word lists
+- **To teach someone Fiwo:** the teaching instructions, the short rules and both word lists, then one part of the guidebook at a time
+- **To answer a difficult question about grammar:** the part of the full rules that has it
+- **To have everything:** all the parts below, or one zip for a person to give to their AI
+
+## The files
+
+- [Fiwo in one page](https://fiwo-web.com/ai/fiwo-start.md): a first look, enough for very simple sentences (6 KB)
+- [Short rules](https://fiwo-web.com/ai/fiwo-rules-short.md): everything for ordinary Fiwo, condensed for an AI (22 KB)
+- Word list, every word with a short meaning:
+  - [part 1](https://fiwo-web.com/ai/fiwo-words-1.md): grammar words, endings, roots (28 KB)
+  - [part 2](https://fiwo-web.com/ai/fiwo-words-2.md): words made from a prefix and a root (25 KB)
+- [Teaching instructions](https://fiwo-web.com/ai/fiwo-teach.md): how to teach one person, with a list of all chapters and stories (9 KB)
+- Full rules, every rule with all its cases:
+  - [part 1](https://fiwo-web.com/ai/fiwo-rules-1.md): how to answer, sounds, spelling, words (17 KB)
+  - [part 2](https://fiwo-web.com/ai/fiwo-rules-2.md): sentences 1 to 9 (27 KB)
+  - [part 3](https://fiwo-web.com/ai/fiwo-rules-3.md): sentences 10 to 20, numbers, calendar (28 KB)
+- Dictionary, 2,222 words with definitions, by the English:
+  - ["a" to "century"](https://fiwo-web.com/ai/fiwo-dictionary-1.md): 37 KB
+  - ["certainty" to "dryness"](https://fiwo-web.com/ai/fiwo-dictionary-2.md): 37 KB
+  - ["dust" to "hang"](https://fiwo-web.com/ai/fiwo-dictionary-3.md): 37 KB
+  - ["happen" to "loving"](https://fiwo-web.com/ai/fiwo-dictionary-4.md): 37 KB
+  - ["low" to "performer"](https://fiwo-web.com/ai/fiwo-dictionary-5.md): 37 KB
+  - ["person" to "salt"](https://fiwo-web.com/ai/fiwo-dictionary-6.md): 37 KB
+  - ["salty" to "symbolic"](https://fiwo-web.com/ai/fiwo-dictionary-7.md): 37 KB
+  - ["system" to "youth"](https://fiwo-web.com/ai/fiwo-dictionary-8.md): 37 KB
+- Guidebook, 72 chapters with exercises and answers:
+  - [chapters 1 to 24](https://fiwo-web.com/ai/fiwo-guidebook-1.md): 36 KB
+  - [chapters 25 to 47](https://fiwo-web.com/ai/fiwo-guidebook-2.md): 37 KB
+  - [chapters 48 to 72](https://fiwo-web.com/ai/fiwo-guidebook-3.md): 35 KB
+- Stories, each line with its English, from easy to difficult:
+  - [stories 0 to 10](https://fiwo-web.com/ai/fiwo-stories-1.md): 32 KB
+  - [stories 11 to 15](https://fiwo-web.com/ai/fiwo-stories-2.md): 30 KB
+  - [stories 16 to 18](https://fiwo-web.com/ai/fiwo-stories-3.md): 31 KB
+- [Everything in one zip](https://fiwo-web.com/ai/fiwo-all.zip): for a person who gives files to an AI (213 KB, 645 KB unpacked)
+- [Rule book in one file](https://fiwo-web.com/ai/fiwo-rule-book.md): the full rules and the word list together (124 KB). Too long for many page readers; take the parts instead
+- [Parser](https://fiwo-web.com/ai/fiwo-parser.zip): a Python program without dependencies that says whether a Fiwo sentence is right (104 KB)
 
 ## Pages for people
 
